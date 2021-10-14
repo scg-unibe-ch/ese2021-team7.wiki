@@ -1,7 +1,7 @@
 A very crude overview over the system architecture as reference. This can be expanded. Because one cannot add pictures here, I try to do this with text only.
 **View in edit mode**
 
-|________________________________________|     ------>|Category         |
+|________________________________________|     ------>|Category         |\n
 |   Post                                 |     |      |_________________|
 |________________________________________|     |      |categories: Enum |
 |Id: int                                 |     |      |_________________|
