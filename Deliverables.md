@@ -8,4 +8,4 @@ This is a list of the interactive Google Docs for the different deliverables.
 
 [Deliverable 4: Modelling objects and classes](https://docs.google.com/document/d/1DC3cI9AlmL1t8HDmWW6C0y7hVZSu5KYXasVAOKOWfmM/edit)
 
-[Deliverable 5: Activity Diagram](https://docs.google.com/document/d/1M_oGYwHbg9V8KMtUyFWw3TO0R2pJfyAzsUlx8PlOBqs/edit?usp=sharing)
+[Exercise 5.3: Activity Diagram](https://docs.google.com/document/d/1M_oGYwHbg9V8KMtUyFWw3TO0R2pJfyAzsUlx8PlOBqs/edit?usp=sharing)
