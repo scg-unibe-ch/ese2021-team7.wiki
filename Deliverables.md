@@ -7,3 +7,5 @@ This is a list of the interactive Google Docs for the different deliverables.
 [Mockup](https://xd.adobe.com/view/cfbf49e2-2c74-4f10-a77a-73e63a449308-9aec/)
 
 [Deliverable 4: Modelling objects and classes](https://docs.google.com/document/d/1DC3cI9AlmL1t8HDmWW6C0y7hVZSu5KYXasVAOKOWfmM/edit)
+
+[Deliverable 5: Activity Diagram](https://docs.google.com/document/d/1M_oGYwHbg9V8KMtUyFWw3TO0R2pJfyAzsUlx8PlOBqs/edit?usp=sharing)
